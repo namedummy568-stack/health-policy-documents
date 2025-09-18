@@ -1,7 +1,7 @@
 # Health Literacy Policy Draft v2.0
 
 ## Introduction
-This policy outlines recommendations for improving health literacy among disadvantaged populations. Health literacy is crucial for individuals to make informed decisions about their health and access appropriate healthcare services.
+This policy outlines recommendations for improving health literacy among disadvantaged populations. Health literacy is crucial for individuals to make informed decisions about their health and access appropriate healthcare services. Enhanced health literacy can lead to improved public health outcomes and reduced healthcare costs.
 
 ## Recommendations
 
